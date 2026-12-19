@@ -1,0 +1,50 @@
+{
+ "groups": [
+  {
+   "key": "1604",
+   "from": 0,
+   "files": [
+    "prompt_sandy_repair_distantlights.ymap",
+    "prompt_sandy_repair_lodlights.ymap",
+    "vw_distlodlights_medium028.ymap",
+    "vw_distlodlights_small004.ymap",
+    "vw_lodlights_medium028.ymap",
+    "vw_lodlights_small004.ymap"
+   ]
+  },
+  {
+   "key": "2060",
+   "from": 2060,
+   "files": [
+    "prompt_sandy_repair_distantlights.ymap",
+    "prompt_sandy_repair_lodlights.ymap",
+    "vw_distlodlights_medium028.ymap",
+    "vw_distlodlights_small004.ymap",
+    "vw_lodlights_medium028.ymap",
+    "vw_lodlights_small004.ymap"
+   ]
+  },
+  {
+   "key": "3751",
+   "from": 3751,
+   "files": [
+    "m25_2_distlodlights_medium026.ymap",
+    "m25_2_distlodlights_medium028.ymap",
+    "m25_2_distlodlights_small003.ymap",
+    "m25_2_distlodlights_small004.ymap",
+    "m25_2_distlodlights_small013.ymap",
+    "m25_2_lodlights_medium026.ymap",
+    "m25_2_lodlights_medium028.ymap",
+    "m25_2_lodlights_small003.ymap",
+    "m25_2_lodlights_small004.ymap",
+    "m25_2_lodlights_small013.ymap",
+    "prompt_sandy_repair_distantlights.ymap",
+    "prompt_sandy_repair_lodlights.ymap",
+    "vw_distlodlights_medium028.ymap",
+    "vw_distlodlights_small004.ymap",
+    "vw_lodlights_medium028.ymap",
+    "vw_lodlights_small004.ymap"
+   ]
+  }
+ ]
+}
