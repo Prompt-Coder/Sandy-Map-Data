@@ -1,0 +1,30 @@
+{
+ "groups": [
+  {
+   "key": "1604",
+   "from": 0,
+   "files": [
+    "vw_distlodlights_medium028.ymap",
+    "vw_lodlights_medium028.ymap"
+   ]
+  },
+  {
+   "key": "2060",
+   "from": 2060,
+   "files": [
+    "vw_distlodlights_medium028.ymap",
+    "vw_lodlights_medium028.ymap"
+   ]
+  },
+  {
+   "key": "3751",
+   "from": 3751,
+   "files": [
+    "m25_2_distlodlights_medium028.ymap",
+    "m25_2_lodlights_medium028.ymap",
+    "vw_distlodlights_medium028.ymap",
+    "vw_lodlights_medium028.ymap"
+   ]
+  }
+ ]
+}
